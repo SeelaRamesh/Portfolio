@@ -1,0 +1,154 @@
+
+
+#contact-section{
+    background-color: rgb(18, 1, 1);
+    /* border: 1px solid white; */
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#contact-section form{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    gap: 15px;
+    /* background-color: white; */
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 3rem;
+    color: white;
+    flex-wrap: wrap;
+    max-width: 700px;
+    /* margin: 2rem auto 5rem; */
+    /* box-shadow: 0px 0px 10px rgb(240, 235, 235) ; */
+    border-radius: 5px;
+    /* border: 1px solid white; */
+}
+
+#contact-section h1{
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 800;
+}
+#contact-section label{
+    font-size:12px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifl;
+    font-weight: 600;
+}
+#contact-section input{
+    width: 100%;
+    height: fit-content;
+    font-size:10px;
+    font-family: system-ui;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+#contact-section textarea{
+    width: 100%;
+    height: fit-content;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: system-ui;
+    font-size: 12px;
+}
+
+#contact-section button{
+    width: 100%;
+    background-color: rgb(69, 6, 6);
+    color: white;
+    font-family: 800;
+    height: fit-content;
+    border-radius: 10px;
+    text-align: center;
+    border: 0px;
+    font-size: 12px;
+    padding: 10px;
+    font-family:  sans-serif;
+}
+
+#contact-section button:hover{
+    transform: scale(1.05);
+    transition: all 0.5s;
+}
+
+
+#working-domains{
+    display: flex;
+    width: 50%;
+    height: inherit;
+    /* border: 1px solid white; */
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 3rem;
+    color: white;
+    font-size: 16px;
+}
+
+#working-domains p{
+    font-size: 1.2rem;
+    color: white;
+    font-weight: 800;
+    font-family: system-ui;
+}
+#working-domains a{
+    text-decoration: none;
+    color: rgb(239, 165, 165);
+    background-color: rgb(54, 4, 4);
+    border: 1px solid;
+    width: 100px;
+    text-align: center;
+    border-radius:10px;
+    padding: 2px;
+}
+
+#working-domains a:hover{
+    color: white;
+}
+
+
+
+@media  screen and (max-width:575.98px) {
+    #contact-section{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: fit-content;
+       
+    }   
+
+    #contact-section form {
+        width: 100%;
+        margin-bottom: 0rem;
+        padding-bottom: 0.5rem;
+    }
+
+    #working-domains{
+        display: flex;
+        width:100%;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        flex-direction: row;
+        height: fit-content;
+        padding: 0px;
+    }
+
+    #working-domains p{
+        font-size: 0.35rem;
+    }
+    #working-domains a{
+        font-size: 0.3rem;
+        padding: 0.1rem;
+        width: fit-content;
+        height: fit-content;
+    }
+}
+

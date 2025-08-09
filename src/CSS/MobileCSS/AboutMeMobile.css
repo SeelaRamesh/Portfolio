@@ -1,0 +1,54 @@
+@media screen and (max-width:575.98px){
+    #aboutme{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* gap: 0.5rem; */
+    width: 100%;
+    height:fit-content;
+}
+
+#aboutme img{
+    max-width: 75%;
+    max-height:400px;
+}
+
+#about-information p{
+    font-size: 15px;
+    line-height: 1.25rem;
+    text-align: justify;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#about-information{
+    width: 100%;
+    /* border: 2px solid white; */
+    margin: 0px;
+}
+
+#working-tools{
+    display: flex;
+    flex-wrap: wrap;
+}   
+
+.tool_widget{
+    width: 80px;
+    height: 80px;
+    margin: 0px;
+}
+.tool_widget i{
+    font-size: 20px;
+}
+.tool_widget h3{
+    font-size: 15px;
+}
+#image-widget{
+    width: 100%;
+    height: fit-content;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+}
+}

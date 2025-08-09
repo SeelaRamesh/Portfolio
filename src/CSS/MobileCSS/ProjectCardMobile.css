@@ -1,0 +1,68 @@
+@media screen and (max-width:575.98px) {
+
+#project-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: fit-content;
+}
+.Project-card-title{
+    font-size: 1rem;
+
+}
+
+.Project-card{
+    max-width: 100%;
+    width: 80%;
+    height: fit-content;
+    padding: 0.5rem;
+
+}
+
+.Project-description-section{
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* border: 1px solid white; */
+
+}
+
+.Project-description-section img{
+    max-width: 100%;
+    width: 80%;
+    margin: 0.5rem;
+    height: fit-content;
+}
+.Project-description-section p{
+    font-size: 12px;
+    line-height: 1rem;
+    width: 100%;
+    text-align: justify;
+}
+
+
+.tools-used{
+    display: flex;
+    flex-wrap:wrap;
+    gap:0.5rem;
+} 
+
+.projectcard-tool-widget{
+    font-size: 0.45rem;
+    padding: 0.4rem 0.6rem;
+}
+
+.project-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.5rem;
+}
+}
